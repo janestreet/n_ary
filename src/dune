@@ -5,3 +5,675 @@
  (preprocess
   (pps ppx_compare ppx_enumerate ppx_hash ppx_sexp_conv ppx_sexp_message
     -compare-require-explicit-locality)))
+
+(rule
+ (targets enum2.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum2.mli")))
+
+(rule
+ (targets tuple2.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple2.mli")))
+
+(rule
+ (targets variant2.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant2.mli")))
+
+(rule
+ (targets list2.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list2.mli")))
+
+(rule
+ (targets enum4.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum4.mli")))
+
+(rule
+ (targets tuple4.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple4.mli")))
+
+(rule
+ (targets variant4.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant4.mli")))
+
+(rule
+ (targets list4.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list4.mli")))
+
+(rule
+ (targets enum5.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum5.mli")))
+
+(rule
+ (targets tuple5.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple5.mli")))
+
+(rule
+ (targets variant5.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant5.mli")))
+
+(rule
+ (targets list5.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list5.mli")))
+
+(rule
+ (targets enum6.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum6.mli")))
+
+(rule
+ (targets tuple6.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple6.mli")))
+
+(rule
+ (targets variant6.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant6.mli")))
+
+(rule
+ (targets list6.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list6.mli")))
+
+(rule
+ (targets enum7.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum7.mli")))
+
+(rule
+ (targets tuple7.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple7.mli")))
+
+(rule
+ (targets variant7.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant7.mli")))
+
+(rule
+ (targets list7.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list7.mli")))
+
+(rule
+ (targets enum8.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum8.mli")))
+
+(rule
+ (targets tuple8.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple8.mli")))
+
+(rule
+ (targets variant8.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant8.mli")))
+
+(rule
+ (targets list8.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list8.mli")))
+
+(rule
+ (targets enum9.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum9.mli")))
+
+(rule
+ (targets tuple9.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple9.mli")))
+
+(rule
+ (targets variant9.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant9.mli")))
+
+(rule
+ (targets list9.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list9.mli")))
+
+(rule
+ (targets enum10.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum10.mli")))
+
+(rule
+ (targets tuple10.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple10.mli")))
+
+(rule
+ (targets variant10.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant10.mli")))
+
+(rule
+ (targets list10.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list10.mli")))
+
+(rule
+ (targets enum11.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum11.mli")))
+
+(rule
+ (targets tuple11.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple11.mli")))
+
+(rule
+ (targets variant11.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant11.mli")))
+
+(rule
+ (targets list11.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list11.mli")))
+
+(rule
+ (targets enum12.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum12.mli")))
+
+(rule
+ (targets tuple12.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple12.mli")))
+
+(rule
+ (targets variant12.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant12.mli")))
+
+(rule
+ (targets list12.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list12.mli")))
+
+(rule
+ (targets enum13.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum13.mli")))
+
+(rule
+ (targets tuple13.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple13.mli")))
+
+(rule
+ (targets variant13.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant13.mli")))
+
+(rule
+ (targets list13.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list13.mli")))
+
+(rule
+ (targets enum14.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum14.mli")))
+
+(rule
+ (targets tuple14.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple14.mli")))
+
+(rule
+ (targets variant14.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant14.mli")))
+
+(rule
+ (targets list14.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list14.mli")))
+
+(rule
+ (targets enum15.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum15.mli")))
+
+(rule
+ (targets tuple15.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple15.mli")))
+
+(rule
+ (targets variant15.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant15.mli")))
+
+(rule
+ (targets list15.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list15.mli")))
+
+(rule
+ (targets enum16.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum16.mli")))
+
+(rule
+ (targets tuple16.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple16.mli")))
+
+(rule
+ (targets variant16.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant16.mli")))
+
+(rule
+ (targets list16.mli)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list16.mli")))
+
+(rule
+ (targets enum2.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum2.ml")))
+
+(rule
+ (targets tuple2.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple2.ml")))
+
+(rule
+ (targets variant2.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant2.ml")))
+
+(rule
+ (targets list2.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list2.ml")))
+
+(rule
+ (targets enum4.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum4.ml")))
+
+(rule
+ (targets tuple4.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple4.ml")))
+
+(rule
+ (targets variant4.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant4.ml")))
+
+(rule
+ (targets list4.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list4.ml")))
+
+(rule
+ (targets enum5.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum5.ml")))
+
+(rule
+ (targets tuple5.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple5.ml")))
+
+(rule
+ (targets variant5.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant5.ml")))
+
+(rule
+ (targets list5.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list5.ml")))
+
+(rule
+ (targets enum6.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum6.ml")))
+
+(rule
+ (targets tuple6.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple6.ml")))
+
+(rule
+ (targets variant6.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant6.ml")))
+
+(rule
+ (targets list6.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list6.ml")))
+
+(rule
+ (targets enum7.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum7.ml")))
+
+(rule
+ (targets tuple7.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple7.ml")))
+
+(rule
+ (targets variant7.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant7.ml")))
+
+(rule
+ (targets list7.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list7.ml")))
+
+(rule
+ (targets enum8.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum8.ml")))
+
+(rule
+ (targets tuple8.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple8.ml")))
+
+(rule
+ (targets variant8.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant8.ml")))
+
+(rule
+ (targets list8.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list8.ml")))
+
+(rule
+ (targets enum9.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum9.ml")))
+
+(rule
+ (targets tuple9.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple9.ml")))
+
+(rule
+ (targets variant9.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant9.ml")))
+
+(rule
+ (targets list9.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list9.ml")))
+
+(rule
+ (targets enum10.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum10.ml")))
+
+(rule
+ (targets tuple10.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple10.ml")))
+
+(rule
+ (targets variant10.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant10.ml")))
+
+(rule
+ (targets list10.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list10.ml")))
+
+(rule
+ (targets enum11.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum11.ml")))
+
+(rule
+ (targets tuple11.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple11.ml")))
+
+(rule
+ (targets variant11.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant11.ml")))
+
+(rule
+ (targets list11.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list11.ml")))
+
+(rule
+ (targets enum12.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum12.ml")))
+
+(rule
+ (targets tuple12.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple12.ml")))
+
+(rule
+ (targets variant12.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant12.ml")))
+
+(rule
+ (targets list12.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list12.ml")))
+
+(rule
+ (targets enum13.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum13.ml")))
+
+(rule
+ (targets tuple13.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple13.ml")))
+
+(rule
+ (targets variant13.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant13.ml")))
+
+(rule
+ (targets list13.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list13.ml")))
+
+(rule
+ (targets enum14.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum14.ml")))
+
+(rule
+ (targets tuple14.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple14.ml")))
+
+(rule
+ (targets variant14.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant14.ml")))
+
+(rule
+ (targets list14.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list14.ml")))
+
+(rule
+ (targets enum15.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum15.ml")))
+
+(rule
+ (targets tuple15.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple15.ml")))
+
+(rule
+ (targets variant15.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant15.ml")))
+
+(rule
+ (targets list15.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list15.ml")))
+
+(rule
+ (targets enum16.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > enum16.ml")))
+
+(rule
+ (targets tuple16.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > tuple16.ml")))
+
+(rule
+ (targets variant16.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > variant16.ml")))
+
+(rule
+ (targets list16.ml)
+ (deps ../gen/gen_n_ary.exe)
+ (action
+  (bash "../gen/gen_n_ary.exe %{targets} > list16.ml")))
