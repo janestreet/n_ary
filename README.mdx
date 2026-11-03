@@ -1,5 +1,4 @@
-N_ary
-=====
+# N_ary
 
 Provides `N`-ary datatypes and operations.
 
@@ -55,7 +54,7 @@ Enumeration modules define constants:
 
 ```ocaml
 # Enum3.case0
-- : t = N_ary.Enum3.Case0
+- : t = Enum3.Case0
 ```
 
 Enumeration modules define predicates:
@@ -73,7 +72,7 @@ Enumeration modules also define conversions to and from `int`:
 # Enum3.to_int Case2
 - : int = 2
 # Enum3.of_int_exn 2
-- : t = N_ary.Enum3.Case2
+- : t = Enum3.Case2
 ```
 
 ## Variants
@@ -93,7 +92,7 @@ Variant modules define constructors:
 
 ```ocaml
 # Variant3.case0 "hello"
-- : (string, 'a, 'b) t = N_ary.Variant3.Case0 "hello"
+- : (string, 'a, 'b) t = Variant3.Case0 "hello"
 ```
 
 Variant modules define predicates:
@@ -109,9 +108,9 @@ Variant modules define accessors:
 
 ```ocaml
 # Variant3.get_case2 (Case1 `A)
-- : 'a option = Base.Option.None
+- : 'a option = Option.None
 # Variant3.get_case2 (Case2 `B)
-- : [> `B ] option = Base.Option.Some `B
+- : [> `B ] option = Option.Some `B
 ```
 
 Variant modules define a `map` function over all cases:
@@ -120,18 +119,18 @@ Variant modules define a `map` function over all cases:
 # let f = Variant3.map ~f0:Int.succ ~f1:List.rev ~f2:String.uppercase
 val f : (int, 'a list, string) t -> (int, 'a list, string) t = <fun>
 # f (Case0 100)
-- : (int, 'a list, string) t = N_ary.Variant3.Case0 101
+- : (int, 'a list, string) t = Variant3.Case0 101
 # f (Case2 "lorem ipsum")
-- : (int, 'a list, string) t = N_ary.Variant3.Case2 "LOREM IPSUM"
+- : (int, 'a list, string) t = Variant3.Case2 "LOREM IPSUM"
 ```
 
 Variant modules define `map_case*` functions for each case:
 
 ```ocaml
 # Variant3.map_case0 ~f:Int.succ (Case0 100)
-- : (int, 'a, 'b) t = N_ary.Variant3.Case0 101
+- : (int, 'a, 'b) t = Variant3.Case0 101
 # Variant3.map_case0 ~f:Int.succ (Case2 "lorem ipsum")
-- : (int, 'a, string) t = N_ary.Variant3.Case2 "lorem ipsum"
+- : (int, 'a, string) t = Variant3.Case2 "lorem ipsum"
 ```
 
 ## Tuples
@@ -231,7 +230,7 @@ _N_-ary map operates on _N_ lists at a time.
 - : int list = [135; 246]
 # List3.mapi [] [ 1 ] [ 2; 3 ] ~f:(fun _ _ _ -> assert false)
 - : 'a list List.Or_unequal_lengths.t =
-Base.List.Or_unequal_lengths.Unequal_lengths
+List.Or_unequal_lengths.Unequal_lengths
 ```
 
 ### Iter
@@ -252,6 +251,5 @@ for details.
 Exception: "N_ary.List3.iter_exn: lists have unequal lengths"
 # List3.iter [ 1; 2 ] [ 3; 4 ] [ 5; 6; 7 ] ~f:(fun x y z ->
     Stdio.printf "%d%d%d\n%!" x y z)
-- : unit List.Or_unequal_lengths.t =
-Base.List.Or_unequal_lengths.Unequal_lengths
+- : unit List.Or_unequal_lengths.t = List.Or_unequal_lengths.Unequal_lengths
 ```
